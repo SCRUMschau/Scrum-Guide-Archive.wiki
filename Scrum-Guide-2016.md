@@ -1,3 +1,10 @@
+- [The Scrum Guide](#the-scrum-guide)
+  * [Purpose of the Scrum Guide](#purpose-of-the-scrum-guide)
+  * [Definition of Scrum](#definition-of-scrum)
+  * [Scrum Theory](#scrum-theory)
+
+***
+
 # The Scrum Guide  
 The Definitive Guide to Scrum:  
 The Rules of the Game  
@@ -6,13 +13,8 @@ July 2016
 
 Developed and sustained by Ken Schwaber and Jeff Sutherland
 
-***
-- [The Scrum Guide](#the-scrum-guide)
-- [The Definitive Guide to Scrum:](#the-definitive-guide-to-scrum-)
-- [The Rules of the Game](#the-rules-of-the-game)
-  * [Purpose of the Scrum Guide](#purpose-of-the-scrum-guide)
-  * [Definition of Scrum](#definition-of-scrum)
-  * [Scrum Theory](#scrum-theory)
+
+
 
 ## Purpose of the Scrum Guide
 Scrum is a framework for developing and sustaining complex products. 
