@@ -35,7 +35,7 @@
   * [Schlussbemerkung](#schlussbemerkung)
   * [Danksagungen](#danksagungen)
     + [Menschen](#menschen)
-  * [Historie](#historie)
+    + [Historie](#historie)
 
 ***
 
@@ -540,7 +540,7 @@ Jeff Sutherland arbeitete mit Jeff McKenna sowie John Scumniotales, und Ken Schw
 Viele weitere haben in den folgenden Jahren einen Beitrag geleistet. 
 Ohne deren Hilfe wäre Scrum nicht so ausgefeilt, wie es heute ist.
 
-## Historie
+### Historie
 Ken Schwaber und Jeff Sutherland haben Scrum gemeinsam zum ersten Mal auf der OOPSLA Konferenz 1995 präsentiert. 
 Diese Präsentation dokumentierte im Kern die Erkenntnisse, die Ken und Jeff in den vorher vergangenen Jahren bei der Anwendung von Scrum gewonnen hatten.
 
