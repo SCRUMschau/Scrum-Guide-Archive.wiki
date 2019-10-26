@@ -1,45 +1,3 @@
-- [The Scrum Guide](#the-scrum-guide)
-  * [Purpose of the Scrum Guide](#purpose-of-the-scrum-guide)
-  * [Definition of Scrum](#definition-of-scrum)
-  * [Scrum Theory](#scrum-theory)
-    + [Transparency](#transparency)
-    + [Inspection](#inspection)
-    + [Adaptation](#adaptation)
-  * [Scrum Values](#scrum-values)
-  * [The Scrum Team](#the-scrum-team)
-    + [The Product Owner](#the-product-owner)
-    + [The Development Team](#the-development-team)
-      - [Development Team Size](#development-team-size)
-    + [The Scrum Master](#the-scrum-master)
-      - [Scrum Master Service to the Product Owner](#scrum-master-service-to-the-product-owner)
-      - [Scrum Master Service to the Development Team](#scrum-master-service-to-the-development-team)
-      - [Scrum Master Service to the Organization](#scrum-master-service-to-the-organization)
-  * [Scrum Events](#scrum-events)
-    + [The Sprint](#the-sprint)
-      - [Cancelling a Sprint](#cancelling-a-sprint)
-    + [Sprint Planning](#sprint-planning)
-      - [Topic One: What can be done this Sprint?](#topic-one--what-can-be-done-this-sprint-)
-      - [Topic Two: How will the chosen work get done?](#topic-two--how-will-the-chosen-work-get-done-)
-      - [Sprint Goal](#sprint-goal)
-    + [Daily Scrum](#daily-scrum)
-    + [Sprint Review](#sprint-review)
-    + [Sprint Retrospective](#sprint-retrospective)
-  * [Scrum Artifacts](#scrum-artifacts)
-    + [Product Backlog](#product-backlog)
-      - [Monitoring Progress Toward a Goal](#monitoring-progress-toward-a-goal)
-    + [Sprint Backlog](#sprint-backlog)
-      - [Monitoring Sprint Progress](#monitoring-sprint-progress)
-    + [Increment](#increment)
-  * [Artifact Transparency](#artifact-transparency)
-    + [Definition of “Done”](#definition-of--done-)
-  * [End Note](#end-note)
-  * [Acknowledgements](#acknowledgements)
-    + [People](#people)
-  * [History](#history)
-
-***
-
-
 # The Scrum Guide
 The Definitive Guide to Scrum: The Rules of the Game
 
@@ -87,12 +45,12 @@ Transparency requires those aspects be defined by a common standard so observers
 
 For example:
 * A common language referring to the process must be shared by all participants; and,
-* Those performing the work and those accepting the work product must share a common
-definition of “Done”.
+* Those performing the work and those accepting the work product must share a common definition of “Done”.
 
 ### Inspection
 Scrum users must frequently inspect Scrum artifacts and progress toward a Sprint Goal to detect undesirable variances. 
-Their inspection should not be so frequent that inspection gets in the way of the work. Inspections are most beneficial when diligently performed by skilled inspectors at the point of work.
+Their inspection should not be so frequent that inspection gets in the way of the work. 
+Inspections are most beneficial when diligently performed by skilled inspectors at the point of work.
 
 ### Adaptation
 If an inspector determines that one or more aspects of a process deviate outside acceptable limits, and that the resulting product will be unacceptable, the process or the material being processed must be adjusted. 
@@ -110,7 +68,8 @@ The Scrum Team members learn and explore those values as they work with the Scru
 
 Successful use of Scrum depends on people becoming more proficient in living these five values.
 People personally commit to achieving the goals of the Scrum Team. 
-The Scrum Team members have courage to do the right thing and work on tough problems. Everyone focuses on the work of the Sprint and the goals of the Scrum Team. 
+The Scrum Team members have courage to do the right thing and work on tough problems. 
+Everyone focuses on the work of the Sprint and the goals of the Scrum Team. 
 The Scrum Team and its stakeholders agree to be open about all the work and the challenges with performing the work. 
 Scrum Team members respect each other to be capable, independent people.
 
@@ -122,7 +81,8 @@ Cross-functional teams have all competencies needed to accomplish the work witho
 The team model in Scrum is designed to optimize flexibility, creativity, and
 productivity.
 
-Scrum Teams deliver products iteratively and incrementally, maximizing opportunities for feedback. Incremental deliveries of “Done” product ensure a potentially useful version of working product is always available.
+Scrum Teams deliver products iteratively and incrementally, maximizing opportunities for feedback. 
+Incremental deliveries of “Done” product ensure a potentially useful version of working product is always available.
 
 ### The Product Owner
 The Product Owner is responsible for maximizing the value of the product and the work of the Development Team. 
@@ -150,8 +110,8 @@ No one is allowed to tell the Development Team to work from a different set of r
 The Development Team consists of professionals who do the work of delivering a potentially releasable Increment of “Done” product at the end of each Sprint. 
 Only members of the Development Team create the Increment.
 
-Development Teams are structured and empowered by the organization to organize and
-manage their own work. The resulting synergy optimizes the Development Team’s overall efficiency and effectiveness.
+Development Teams are structured and empowered by the organization to organize and manage their own work. 
+The resulting synergy optimizes the Development Team’s overall efficiency and effectiveness.
 
 Development Teams have the following characteristics:
 * They are self-organizing. No one (not even the Scrum Master) tells the Development Team how to turn Product Backlog into Increments of potentially releasable functionality;
@@ -171,7 +131,8 @@ The Product Owner and Scrum Master roles are not included in this count unless t
 ### The Scrum Master
 The Scrum Master is responsible for ensuring Scrum is understood and enacted. 
 Scrum Masters do this by ensuring that the Scrum Team adheres to Scrum theory, practices, and rules.
-The Scrum Master is a servant-leader for the Scrum Team. The Scrum Master helps those outside the Scrum Team understand which of their interactions with the Scrum Team are helpful and which aren’t. 
+The Scrum Master is a servant-leader for the Scrum Team. 
+The Scrum Master helps those outside the Scrum Team understand which of their interactions with the Scrum Team are helpful and which aren’t. 
 The Scrum Master helps everyone change these interactions to maximize the value created by the Scrum Team.
 
 #### Scrum Master Service to the Product Owner
@@ -201,7 +162,8 @@ The Scrum Master serves the organization in several ways, including:
 
 ## Scrum Events
 Prescribed events are used in Scrum to create regularity and to minimize the need for meetings not defined in Scrum. 
-All events are time-boxed events, such that every event has a maximum duration. Once a Sprint begins, its duration is fixed and cannot be shortened or lengthened. 
+All events are time-boxed events, such that every event has a maximum duration. 
+Once a Sprint begins, its duration is fixed and cannot be shortened or lengthened. 
 The remaining events may end whenever the purpose of the event is achieved, ensuring an appropriate amount of time is spent without allowing waste in the process.
 
 Other than the Sprint itself, which is a container for all other events, each event in Scrum is a formal opportunity to inspect and adapt something. 
@@ -219,17 +181,22 @@ During the Sprint:
 * Quality goals do not decrease; and,
 * Scope may be clarified and re-negotiated between the Product Owner and Development Team as more is learned.
 
-Each Sprint may be considered a project with no more than a one-month horizon. Like projects, Sprints are used to accomplish something. Each Sprint has a definition of what is to be built, a design and flexible plan that will guide building it, the work, and the resultant product.
+Each Sprint may be considered a project with no more than a one-month horizon. 
+Like projects, Sprints are used to accomplish something. 
+Each Sprint has a definition of what is to be built, a design and flexible plan that will guide building it, the work, and the resultant product.
 
-Sprints are limited to one calendar month. When a Sprint’s horizon is too long the definition of what is being built may change, complexity may rise, and risk may increase. 
-Sprints enable predictability by ensuring inspection and adaptation of progress toward a Sprint Goal at least every calendar month. Sprints also limit risk to one calendar month of cost.
+Sprints are limited to one calendar month. 
+When a Sprint’s horizon is too long the definition of what is being built may change, complexity may rise, and risk may increase. 
+Sprints enable predictability by ensuring inspection and adaptation of progress toward a Sprint Goal at least every calendar month. 
+Sprints also limit risk to one calendar month of cost.
 
 #### Cancelling a Sprint
 A Sprint can be cancelled before the Sprint time-box is over. 
 Only the Product Owner has the authority to cancel the Sprint, although he or she may do so under influence from the stakeholders, the Development Team, or the Scrum Master.
 
 A Sprint would be cancelled if the Sprint Goal becomes obsolete. 
-This might occur if the company changes direction or if market or technology conditions change. In general, a Sprint should be cancelled if it no longer makes sense given the circumstances. 
+This might occur if the company changes direction or if market or technology conditions change. 
+In general, a Sprint should be cancelled if it no longer makes sense given the circumstances. 
 But, due to the short duration of Sprints, cancellation rarely makes sense.
 
 When a Sprint is cancelled, any completed and “Done” Product Backlog items are reviewed. 
@@ -285,19 +252,22 @@ By the end of the Sprint Planning, the Development Team should be able to explai
 
 #### Sprint Goal
 The Sprint Goal is an objective set for the Sprint that can be met through the implementation of Product Backlog. 
-It provides guidance to the Development Team on why it is building the Increment. It is created during the Sprint Planning meeting. 
+It provides guidance to the Development Team on why it is building the Increment. 
+It is created during the Sprint Planning meeting. 
 The Sprint Goal gives the Development Team some flexibility regarding the functionality implemented within the Sprint.
 The selected Product Backlog items deliver one coherent function, which can be the Sprint Goal.
 The Sprint Goal can be any other coherence that causes the Development Team to work together rather than on separate initiatives.
 
-As the Development Team works, it keeps the Sprint Goal in mind. In order to satisfy the Sprint Goal, it implements the functionality and technology. 
+As the Development Team works, it keeps the Sprint Goal in mind. 
+In order to satisfy the Sprint Goal, it implements the functionality and technology. 
 If the work turns out to be different than the Development Team expected, they collaborate with the Product Owner to negotiate the scope of Sprint Backlog within the Sprint.
 
 ### Daily Scrum
 The Daily Scrum is a 15-minute time-boxed event for the Development Team to synchronize activities and create a plan for the next 24 hours. 
 This is done by inspecting the work since the last Daily Scrum and forecasting the work that could be done before the next one.
 
-The Daily Scrum is held at the same time and place each day to reduce complexity. During the meeting, the Development Team members explain:
+The Daily Scrum is held at the same time and place each day to reduce complexity. 
+During the meeting, the Development Team members explain:
 * What did I do yesterday that helped the Development Team meet the Sprint Goal?
 * What will I do today to help the Development Team meet the Sprint Goal?
 * Do I see any impediment that prevents me or the Development Team from meeting the
@@ -322,8 +292,10 @@ During the Sprint Review, the Scrum Team and stakeholders collaborate about what
 Based on that and any changes to the Product Backlog during the Sprint, attendees collaborate on the next things that could be done to optimize value.
 This is an informal meeting, not a status meeting, and the presentation of the Increment is intended to elicit feedback and foster collaboration.
 
-This is a four-hour time-boxed meeting for one-month Sprints. For shorter Sprints, the event is usually shorter. 
-The Scrum Master ensures that the event takes place and that attendants understand its purpose. The Scrum Master teaches all to keep it within the time-box.
+This is a four-hour time-boxed meeting for one-month Sprints. 
+For shorter Sprints, the event is usually shorter. 
+The Scrum Master ensures that the event takes place and that attendants understand its purpose. 
+The Scrum Master teaches all to keep it within the time-box.
 
 The Sprint Review includes the following elements:
 * Attendees include the Scrum Team and key stakeholders invited by the Product Owner;
@@ -343,7 +315,8 @@ The Sprint Retrospective is an opportunity for the Scrum Team to inspect itself 
 
 The Sprint Retrospective occurs after the Sprint Review and prior to the next Sprint Planning.
 This is a three-hour time-boxed meeting for one-month Sprints. 
-For shorter Sprints, the event is usually shorter. The Scrum Master ensures that the event takes place and that attendants understand its purpose. 
+For shorter Sprints, the event is usually shorter. 
+The Scrum Master ensures that the event takes place and that attendants understand its purpose. 
 The Scrum Master teaches all to keep it within the time-box. 
 The Scrum Master participates as a peer team member in the meeting from the accountability over the Scrum process.
 
@@ -387,7 +360,8 @@ A Product Backlog attribute that groups items may then be employed.
 
 Product Backlog refinement is the act of adding detail, estimates, and order to items in the Product Backlog. 
 This is an ongoing process in which the Product Owner and the Development Team collaborate on the details of Product Backlog items. 
-During Product Backlog refinement, items are reviewed and revised. The Scrum Team decides how and when refinement is done.
+During Product Backlog refinement, items are reviewed and revised. 
+The Scrum Team decides how and when refinement is done.
 Refinement usually consumes no more than 10% of the capacity of the Development Team.
 However, Product Backlog items can be updated at any time by the Product Owner or at the Product Owner’s discretion.
 
@@ -408,7 +382,8 @@ The Product Owner compares this amount with work remaining at previous Sprint Re
 This information is made transparent to all stakeholders.
 
 Various projective practices upon trending have been used to forecast progress, like burndowns, burn-ups, or cumulative flows. 
-These have proven useful. However, these do not replace the importance of empiricism. 
+These have proven useful. 
+However, these do not replace the importance of empiricism. 
 In complex environments, what will happen is unknown. 
 Only what has happened may be used for forward-looking decision-making.
 
@@ -430,11 +405,12 @@ The Sprint Backlog is a highly visible, real-time picture of the work that the D
 
 #### Monitoring Sprint Progress
 At any point in time in a Sprint, the total work remaining in the Sprint Backlog can be summed.
-The Development Team tracks this total work remaining at least for every Daily Scrum to project the likelihood of achieving the Sprint Goal. By tracking the remaining work throughout the Sprint, the Development Team can manage its progress.
+The Development Team tracks this total work remaining at least for every Daily Scrum to project the likelihood of achieving the Sprint Goal. 
+By tracking the remaining work throughout the Sprint, the Development Team can manage its progress.
 
 ### Increment
 The Increment is the sum of all the Product Backlog items completed during a Sprint and the value of the increments of all previous Sprints. 
-At the end of a Sprint, the new Increment must be “Done,” which means it must be in useable condition and meet the Scrum Team’s definition of “Done.” 
+At the end of a Sprint, the new Increment must be “Done,” which means it must be in useable condition and meet the Scrum Team’s definition of “Done”. 
 It must be in useable condition regardless of whether the Product Owner decides to actually release it.
 
 ## Artifact Transparency
@@ -458,13 +434,13 @@ Although this varies significantly per Scrum Team, members must have a shared un
 This is the definition of “Done” for the Scrum Team and is used to assess when work is complete on the product Increment.
 
 The same definition guides the Development Team in knowing how many Product Backlog items it can select during a Sprint Planning. 
-The purpose of each Sprint is to deliver Increments of potentially releasable functionality that adhere to the Scrum Team’s current definition of “Done.”
+The purpose of each Sprint is to deliver Increments of potentially releasable functionality that adhere to the Scrum Team’s current definition of “Done”.
 
 Development Teams deliver an Increment of product functionality every Sprint. 
 This Increment is useable, so a Product Owner may choose to immediately release it. 
 If the definition of "done" for an increment is part of the conventions, standards or guidelines of the development organization, all Scrum Teams must follow it as a minimum. 
 If "done" for an increment is not a convention of the development organization, the Development Team of the Scrum Team must define a definition of “done” appropriate for the product. 
-If there are multiple Scrum Teams working on the system or product release, the development teams on all of the Scrum Teams must mutually define the definition of “Done.”
+If there are multiple Scrum Teams working on the system or product release, the development teams on all of the Scrum Teams must mutually define the definition of “Done”.
 
 Each Increment is additive to all prior Increments and thoroughly tested, ensuring that all Increments work together.
 As Scrum Teams mature, it is expected that their definitions of “Done” will expand to include more stringent criteria for higher quality. 
@@ -478,9 +454,10 @@ Scrum exists only in its entirety and functions well as a container for other te
 ## Acknowledgements
 ### People
 Of the thousands of people who have contributed to Scrum, we should single out those who were instrumental in its first ten years. 
-First there was Jeff Sutherland working with Jeff McKenna, and Ken Schwaber working with Mike Smith and Chris Martin. Many others contributed in the ensuing years and without their help Scrum would not be refined as it is today.
+First there was Jeff Sutherland working with Jeff McKenna, and Ken Schwaber working with Mike Smith and Chris Martin. 
+Many others contributed in the ensuing years and without their help Scrum would not be refined as it is today.
 
-### History
+## History
 Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA conference in 1995.
 This presentation essentially documented the learning that Ken and Jeff gained over the previous few years applying Scrum.
 The history of Scrum is already considered long. 
